@@ -1,0 +1,15 @@
+# Enable Rewrite Engine
+RewriteEngine On
+
+# Protect sensitive files
+<FilesMatch "^(config|database\.sql)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Set default index
+DirectoryIndex index.php
+
+# Error pages (optional)
+# ErrorDocument 404 /404.php
+
